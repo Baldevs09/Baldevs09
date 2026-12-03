@@ -3,7 +3,7 @@
   &nbsp;&nbsp;&nbsp;
   <imgsrc="https://media.giphy.com/media/Ll22OhMLAlVDb8UQWe/giphy.gif" width="120" height="90" alt="Keep Coding"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="120" height="90" alt="Clean Code"/>
+  <imgsrc="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="120" height="90" alt="Clean Code"/>
   &nbsp;&nbsp;&nbsp;
   <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="120" height="90" alt="Code Typing"/>
   &nbsp;&nbsp;&nbsp;
